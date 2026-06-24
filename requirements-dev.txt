@@ -71,7 +71,7 @@ cachetools==7.0.2
     #   localstack-core (pyproject.toml)
 cattrs==25.3.0
     # via jsii
-cbor2==5.8.0
+cbor2==5.9.0
     # via localstack-core
 certifi==2026.2.25
     # via
@@ -107,7 +107,7 @@ coveralls==4.1.0
     # via localstack-core (pyproject.toml)
 crontab==1.0.5
     # via localstack-core
-cryptography==46.0.5
+cryptography==48.0.1
     # via
     #   joserfc
     #   localstack-core
@@ -118,7 +118,7 @@ cython==3.2.4
     # via localstack-core (pyproject.toml)
 decorator==5.2.1
     # via jsonpath-rw
-deepdiff==8.6.1
+deepdiff==8.6.2
     # via localstack-snapshot
 deptry==0.24.0
     # via localstack-core (pyproject.toml)
@@ -175,7 +175,7 @@ hyperlink==21.0.0
     # via localstack-twisted
 identify==2.6.17
     # via pre-commit
-idna==3.11
+idna==3.15
     # via
     #   anyio
     #   httpx
@@ -351,7 +351,7 @@ publication==0.0.3
     #   jsii
 py-partiql-parser==0.6.3
     # via moto-ext
-pyasn1==0.6.2
+pyasn1==0.6.3
     # via rsa
 pycparser==3.0
     # via cffi
@@ -368,7 +368,7 @@ pygments==2.19.2
     #   rich
 pymongo==4.16.0
     # via localstack-core
-pyopenssl==25.3.0
+pyopenssl==26.0.0
     # via
     #   localstack-core
     #   localstack-twisted
@@ -376,7 +376,7 @@ pypandoc==1.16.2
     # via localstack-core (pyproject.toml)
 pyparsing==3.3.2
     # via moto-ext
-pytest==9.0.2
+pytest==9.0.3
     # via
     #   localstack-core
     #   pytest-rerunfailures
@@ -422,7 +422,7 @@ referencing==0.36.2
     #   jsonschema-specifications
 regex==2026.2.28
     # via cfn-lint
-requests==2.32.5
+requests==2.33.0
     # via
     #   coveralls
     #   docker
@@ -506,7 +506,7 @@ typing-extensions==4.15.0
     #   typing-inspection
 typing-inspection==0.4.2
     # via pydantic
-urllib3==2.6.3
+urllib3==2.7.0
     # via
     #   botocore
     #   docker

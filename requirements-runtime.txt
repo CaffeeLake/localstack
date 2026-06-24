@@ -55,7 +55,7 @@ cachetools==7.0.2
     #   airspeed-ext
     #   localstack-core
     #   localstack-core (pyproject.toml)
-cbor2==5.8.0
+cbor2==5.9.0
     # via localstack-core
 certifi==2026.2.25
     # via
@@ -77,7 +77,7 @@ constantly==23.10.4
     # via localstack-twisted
 crontab==1.0.5
     # via localstack-core (pyproject.toml)
-cryptography==46.0.5
+cryptography==48.0.1
     # via
     #   joserfc
     #   localstack-core
@@ -125,7 +125,7 @@ hyperframe==6.1.0
     # via h2
 hyperlink==21.0.0
     # via localstack-twisted
-idna==3.11
+idna==3.15
     # via
     #   hyperlink
     #   localstack-twisted
@@ -241,7 +241,7 @@ psutil==7.2.2
     #   localstack-core (pyproject.toml)
 py-partiql-parser==0.6.3
     # via moto-ext
-pyasn1==0.6.2
+pyasn1==0.6.3
     # via rsa
 pycparser==3.0
     # via cffi
@@ -255,7 +255,7 @@ pygments==2.19.2
     # via rich
 pymongo==4.16.0
     # via localstack-core (pyproject.toml)
-pyopenssl==25.3.0
+pyopenssl==26.0.0
     # via
     #   localstack-core
     #   localstack-core (pyproject.toml)
@@ -290,7 +290,7 @@ referencing==0.36.2
     #   jsonschema-specifications
 regex==2026.2.28
     # via cfn-lint
-requests==2.32.5
+requests==2.33.0
     # via
     #   docker
     #   jsonschema-path
@@ -350,7 +350,7 @@ typing-extensions==4.15.0
     #   typing-inspection
 typing-inspection==0.4.2
     # via pydantic
-urllib3==2.6.3
+urllib3==2.7.0
     # via
     #   botocore
     #   docker
