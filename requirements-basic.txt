@@ -16,13 +16,13 @@ charset-normalizer==3.4.4
     # via requests
 click==8.3.1
     # via localstack-core (pyproject.toml)
-cryptography==46.0.5
+cryptography==48.0.1
     # via localstack-core (pyproject.toml)
 dnslib==0.9.26
     # via localstack-core (pyproject.toml)
 dnspython==2.8.0
     # via localstack-core (pyproject.toml)
-idna==3.11
+idna==3.15
     # via requests
 markdown-it-py==4.0.0
     # via rich
@@ -40,11 +40,11 @@ python-dotenv==1.2.2
     # via localstack-core (pyproject.toml)
 pyyaml==6.0.3
     # via localstack-core (pyproject.toml)
-requests==2.32.5
+requests==2.33.0
     # via localstack-core (pyproject.toml)
 rich==14.3.3
     # via localstack-core (pyproject.toml)
 semver==3.0.4
     # via localstack-core (pyproject.toml)
-urllib3==2.6.3
+urllib3==2.7.0
     # via requests
